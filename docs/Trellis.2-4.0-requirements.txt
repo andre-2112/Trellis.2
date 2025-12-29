@@ -1,0 +1,33 @@
+# Core PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+pillow>=10.0.0
+opencv-python-headless>=4.8.0
+imageio>=2.31.0
+rembg>=2.0.0
+
+# HuggingFace ecosystem
+transformers>=4.35.0
+diffusers>=0.24.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+huggingface-hub>=0.19.0
+
+# 3D processing
+trimesh>=4.0.0
+
+# S3 integration
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Networking
+requests>=2.31.0
+
+# TRELLIS 2 from GitHub
+git+https://github.com/microsoft/TRELLIS.2.git
+
+# Additional
+numpy>=1.24.0
+scipy>=1.11.0

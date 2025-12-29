@@ -385,33 +385,6 @@ def run_inference_with_logging(pipeline, rgba_image, parameters):
 
 ---
 
-## VERSION 2.0 CHANGELOG
-
-### Added
-✅ Complete documentation of all three input modes (RGBA, RGB+auto, RGB+mask)  
-✅ Comprehensive parameter documentation for inference and export  
-✅ Error checking and validation code examples  
-✅ Detailed logging examples for production debugging  
-✅ Multiple output format documentation (GLB, PLY, OBJ, VXZ)  
-✅ Resolution control at three levels (voxel, triangle, texture)  
-✅ API documentation links section  
-✅ PBR material attribute documentation  
-
-### Fixed
-❌ Corrected input mode handling (pipeline does NOT accept separate mask param)  
-❌ Fixed preprocess_image parameter explanation  
-❌ Added missing grid_size requirement from latents[2]  
-❌ Corrected mesh attribute access (pipeline.pbr_attr_layout, not mesh.layout)  
-❌ Fixed export parameter documentation  
-
-### Changed
-🔄 Reorganized input modes for clarity (RGBA, RGB+auto, RGB+mask handler)  
-🔄 Expanded parameter documentation with value ranges  
-🔄 Enhanced validation and logging examples  
-🔄 Improved resolution control explanations  
-
----
-
 ## IMPLEMENTATION CHECKLIST FOR V2.0
 
 ### Handler Updates Required
