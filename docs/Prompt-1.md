@@ -1,3 +1,5 @@
+# THIS HAS BEEN EXECUTED ALREADY. DO NOTHIING realted to the following below.
+
 we will not deploy v3.1. you will do the following: 
 
 1) create a new set of authoritative documents, under version v4.0, COMPLETELY fixing ALL of the Critical Gaps (Gap 1, 2, 3 and 4) as well as the Important Gaps. Leave only MInor Gaps for the future. Adjust all documents and code files (handler,py - full and minimal), as well as tyesting code, to accomodate the changes. while create a new set of authoritative documents, consolidate the names into a consistent naming structure - "Trellis.2-4.0-$FILE-TITLE.md" (example: "Trellis.2-4.0-Implementation-Guide.md"). While at it, rename the "Deployment_Script" to "Deployment-Plan". 

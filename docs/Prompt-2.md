@@ -1,3 +1,4 @@
+# THIS HAS BEEN EXECUTED ALREADY. DO NOTHIING realted to the following below.
 
 1) rename all existing files in the workspace (specially previous version files), to match the new file naming convention. some filenames will currently have the version in the middle of the filename, while others at the end of the filename. analyse each filename and rename it to match the new naming convention, but keeping the original version number in the filename.
 
