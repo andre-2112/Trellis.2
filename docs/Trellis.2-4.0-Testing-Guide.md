@@ -404,7 +404,47 @@ curl -X POST "$ENDPOINT_URL" \
 
 **Purpose:** Test sync inference with parameter validation
 
-**Create Test Image:**
+### Using Repository Test Images
+
+The workspace includes sample test images in the `images/` folder:
+- **chiller.jpg** (430KB) - Industrial chiller equipment
+- **coil.jpg** (179KB) - HVAC coil system
+- **pump.jpg** (133KB) - Industrial pump
+
+**Load and Encode Test Image:**
+```bash
+# Option 1: Use workspace images
+IMAGE_B64=$(base64 -i ../images/chiller.jpg)
+
+# Option 2: Use Python to load and encode
+IMAGE_B64=$(python3 << 'PYTHON'
+from PIL import Image
+import base64
+from io import BytesIO
+
+# Load image from workspace
+img = Image.open('../images/chiller.jpg').convert('RGB')
+
+# Create mask for testing
+mask = Image.new('L', img.size, 0)
+from PIL import ImageDraw
+draw = ImageDraw.Draw(mask)
+# Create circular mask in center
+width, height = img.size
+draw.ellipse([width*0.2, height*0.2, width*0.8, height*0.8], fill=255)
+
+# Combine to RGBA for mode testing
+r, g, b = img.split()
+rgba = Image.merge('RGBA', (r, g, b, mask))
+
+buffer = BytesIO()
+rgba.save(buffer, format='PNG')
+print(base64.b64encode(buffer.getvalue()).decode())
+PYTHON
+)
+```
+
+**OR Create Test Image Programmatically:**
 ```bash
 IMAGE_B64=$(python3 << 'PYTHON'
 from PIL import Image, ImageDraw
